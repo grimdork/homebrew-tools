@@ -5,13 +5,13 @@
 class Asm68 < Formula
   desc "m68k assembler (asm68)"
   homepage "https://github.com/Urethramancer/m68k"
-  version "0.6.1"
+  version "0.7.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Urethramancer/m68k/releases/download/v0.6.1/m68k_0.6.1_darwin_amd64.tar.gz"
-      sha256 "3c86b84709b65c9e56bc2a184585c5e41a34a5046d81004d0bc521f4c166cf5f"
+      url "https://github.com/Urethramancer/m68k/releases/download/v0.7.0/m68k_0.7.0_darwin_amd64.tar.gz"
+      sha256 "4153addd37cb056a13bbe0089e90a8debc1670d13ae3216175818baf9b28b928"
 
       define_method(:install) do
         bin.install "asm68"
@@ -19,8 +19,8 @@ class Asm68 < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Urethramancer/m68k/releases/download/v0.6.1/m68k_0.6.1_darwin_arm64.tar.gz"
-      sha256 "262d136e2ad72ddca82f6578910d98062e0665732049b1002798b2f0642c862c"
+      url "https://github.com/Urethramancer/m68k/releases/download/v0.7.0/m68k_0.7.0_darwin_arm64.tar.gz"
+      sha256 "4e4023d866372aabe7ef57d0b390a3e0838767b7874241fbb2d9990f5fe1ba8a"
 
       define_method(:install) do
         bin.install "asm68"
@@ -31,16 +31,16 @@ class Asm68 < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Urethramancer/m68k/releases/download/v0.6.1/m68k_0.6.1_linux_amd64.tar.gz"
-      sha256 "5b774fcfcaa20ee11966d7e6e3d462e6b09194cd052c81443362d5cf9c6622c0"
+      url "https://github.com/Urethramancer/m68k/releases/download/v0.7.0/m68k_0.7.0_linux_amd64.tar.gz"
+      sha256 "11c4ad69557263374f11e73f7d3840c5fa60b2565bfe3efcfe01191addd4de49"
       define_method(:install) do
         bin.install "asm68"
         bin.install "dis68"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Urethramancer/m68k/releases/download/v0.6.1/m68k_0.6.1_linux_arm64.tar.gz"
-      sha256 "d9eec69b36559f38d10df9bb23609ad576daf81f0d5de80969c6e90ac834ffb1"
+      url "https://github.com/Urethramancer/m68k/releases/download/v0.7.0/m68k_0.7.0_linux_arm64.tar.gz"
+      sha256 "c2a96f43fc7fea5ce1bf7f7da689f1387f617c7ee81950d5d0a23d2339088b3a"
       define_method(:install) do
         bin.install "asm68"
         bin.install "dis68"
